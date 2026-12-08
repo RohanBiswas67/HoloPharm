@@ -1,0 +1,4 @@
+Model,BothOut_RMSE,BothOut_RMSE_Cliff,BothOut_r,CompOut_RMSE,CompOut_RMSE_Cliff,Inv1_SelfZero,Inv2_AntisymErr
+Ridge (Global QM Diff),0.765,1.5247,0.0989,0.8327,1.5899,0.0,0.0
+DeepDelta-MLP (Global QM),0.76,1.4991,0.1325,0.8106,1.5413,0.1264,0.2499
+CliffODE-SheafNet (End-to-End 3L),0.7652,1.5218,0.0915,0.843,1.6083,0.0,0.0

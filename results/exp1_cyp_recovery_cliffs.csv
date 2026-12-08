@@ -1,0 +1,8 @@
+Drug,Dose_mg,Obs_AUCR,Pred_AUCR,Fold_Error,Within_2Fold,Source
+Tacrolimus,5.0,57.0,48.09,1.185,True,"Lange et al., 2022"
+Midazolam,2.0,15.5,16.53,1.067,True,"Rohr et al., 2024"
+Nirmatrelvir,300.0,7.5,7.94,1.058,True,"Gerhart et al., 2024"
+Cyclosporine,100.0,5.8,6.44,1.111,True,"Lange et al., 2022"
+Rivaroxaban,10.0,1.87,1.92,1.026,True,"Rohr et al., 2024"
+Edoxaban,30.0,1.46,1.52,1.043,True,"Rohr et al., 2024"
+Apixaban,5.0,1.29,1.36,1.056,True,"Rohr et al., 2024"
